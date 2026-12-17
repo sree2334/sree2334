@@ -39,12 +39,12 @@ SmolVLA on a UR5e at 1 kHz.
 
 <sub>C++17 · ros2_control · MuJoCo · LeRobot</sub>
 
-### [skill-rag-planner](https://github.com/sree2334/skill-rag-planner)
+### [rag-robot-task-planner](https://github.com/sree2334/rag-robot-task-planner)
 
 An LLM task planner for the same arm. It plans only from the few skills a retriever pulls
 from the robot's skill library.
 
-<a href="https://github.com/sree2334/skill-rag-planner"><img src="https://raw.githubusercontent.com/sree2334/skill-rag-planner/main/docs/img/demo.gif" alt="UR5e in MuJoCo executing a plan built from retrieved skills" width="100%"></a>
+<a href="https://github.com/sree2334/rag-robot-task-planner"><img src="https://raw.githubusercontent.com/sree2334/rag-robot-task-planner/main/docs/img/demo.gif" alt="UR5e in MuJoCo executing a plan built from retrieved skills" width="100%"></a>
 
 - BM25, dense and hybrid retrieval over a 32- and a 120-skill library.
 - Instructions leave out skills they depend on ("put the block in the drawer" never says
