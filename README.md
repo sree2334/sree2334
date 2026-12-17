@@ -12,7 +12,8 @@
 
 I'm a student at FAU Erlangen-Nürnberg, focused on robotics. I work on getting robot-learning models
 off the GPU and onto robot arms, across the whole stack: policy training in PyTorch and
-Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2.
+Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2. Most of my policy-training work is for my job and isn't
+public.
 
 Open to working-student, internship and thesis roles in Germany.
 
