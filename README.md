@@ -10,13 +10,8 @@
 
 ---
 
-I'm a student at FAU Erlangen-Nürnberg working on robot learning. Most of my projects are
-about the step after training: running a learned policy on a robot arm in real time, and
-planning robot tasks with language models. Before my studies I worked at ISRO on
-launch-vehicle control and navigation.
-
-I'm looking for working-student positions, internships and thesis projects in robotics and
-robot learning in Germany.
+Robot learning student at FAU, previously launch-vehicle control at ISRO. Open to
+working-student, internship and thesis roles in Germany.
 
 ## Projects
 
@@ -48,8 +43,3 @@ library. Adding skills for unmet preconditions raised complete retrieval at k=5 
 **Languages:** C++17, Python<br>
 **Robotics:** ROS 2, ros2_control, MuJoCo, Isaac Sim, Isaac Lab<br>
 **Learning:** PyTorch, LeRobot, imitation learning, VLA fine-tuning, reinforcement learning
-
-## Experience
-
-**ISRO**, Indian Space Research Organisation: launch-vehicle control and navigation, and
-structural FEA, for PSLV and SSLV.
