@@ -1,7 +1,7 @@
 <h1 align="center">Sreelekshmi Vijayan Ganga</h1>
 
 <p align="center">
-  Student at FAU Erlangen-Nürnberg · robot learning and real-time deployment
+  Master's student at FAU Erlangen-Nürnberg · robot learning and real-time deployment
   <br>
   <a href="mailto:Sreeleksmiganga@gmail.com">Email</a> ·
   <a href="https://github.com/sree2334?tab=repositories">Repositories</a> ·
@@ -10,10 +10,9 @@
 
 ---
 
-I'm a student at FAU Erlangen-Nürnberg, focused on robotics. I work on getting robot-learning models
+I'm a master's student at FAU Erlangen-Nürnberg, focused on robotics. I work on getting robot-learning models
 off the GPU and onto robot arms, across the whole stack: policy training in PyTorch and
-Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2. Most of my policy-training work is for my job and isn't
-public.
+Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2.
 
 Open to working-student, internship and thesis roles in Germany.
 
