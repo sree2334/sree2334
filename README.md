@@ -13,7 +13,7 @@
 I'm a robotics student at FAU Erlangen-Nürnberg, working on robot learning for manipulation.
 
 What I work on:
-- Running learned policies (ACT, SmolVLA) on a robot arm in real time, in C++ and ROS 2
+- Running VLA and imitation-learning policies on a robot arm in real time, in C++ and ROS 2
 - Planning robot tasks with language models and retrieval
 - Training policies with imitation learning and RL in LeRobot, PyTorch and Isaac Lab
 
