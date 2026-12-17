@@ -10,12 +10,9 @@
 
 ---
 
-I'm a robotics student at FAU Erlangen-Nürnberg, working on robot learning for manipulation.
-
-What I work on:
-- Running VLA and imitation-learning policies on a robot arm in real time, in C++ and ROS 2
-- Planning robot tasks with language models and retrieval
-- Training policies with imitation learning and RL in LeRobot, PyTorch and Isaac Lab
+I'm a robotics student at FAU Erlangen-Nürnberg. I work on getting robot-learning models
+off the GPU and onto robot arms, across the whole stack: policy training in PyTorch and
+Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2.
 
 Open to working-student, internship and thesis roles in Germany.
 
