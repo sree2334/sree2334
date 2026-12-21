@@ -4,6 +4,7 @@
   Master's student at FAU Erlangen-Nürnberg · robot learning and real-time deployment
   <br>
   <a href="mailto:Sreeleksmiganga@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/sreelekshmi-vijayan-ganga-102902228">LinkedIn</a> ·
   <a href="https://github.com/sree2334?tab=repositories">Repositories</a> ·
   Erlangen, Germany
 </p>
@@ -15,6 +16,13 @@ off the GPU and onto robot arms, across the whole stack: policy training in PyTo
 Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2.
 
 Open to working-student, internship and thesis roles in Germany.
+
+## Current research
+
+**Learning-based garment grasping** · FAPS, FAU Erlangen-Nürnberg · since Aug 2026<br>
+Vision-language-action models (X-VLA, SmolVLA, π0.5) for reaching, cube sorting and garment grasping,
+taken from Isaac Lab and LeRobot towards real Kinova and UR5 arms. Traced a reaching error to
+controller latency and cut it from 5.76 cm to 1.36 cm. The lab code is not public.
 
 ## Projects
 
