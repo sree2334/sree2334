@@ -11,18 +11,13 @@
 
 ---
 
-I'm a master's student at FAU Erlangen-Nürnberg, focused on robotics. I work on getting robot-learning models
-off the GPU and onto robot arms, across the whole stack: policy training in PyTorch and
-Isaac Lab, simulation in MuJoCo, and real-time control in C++ and ROS 2.
+I'm a Master's student at FAU Erlangen-Nürnberg working on robot learning. The part I like most is
+where a model leaves the GPU and has to move a real arm: training policies in PyTorch and Isaac Lab,
+testing them in MuJoCo, and running them in real time with C++ and ROS 2. At FAU's FAPS institute I
+work on vision-language-action models for garment grasping, from simulation towards real Kinova and
+UR5 arms.
 
 Open to working-student, internship and thesis roles in Germany.
-
-## Current research
-
-**Learning-based garment grasping** · FAPS, FAU Erlangen-Nürnberg · since Aug 2026<br>
-Vision-language-action models (X-VLA, SmolVLA, π0.5) for reaching, cube sorting and garment grasping,
-taken from Isaac Lab and LeRobot towards real Kinova and UR5 arms. Traced a reaching error to
-controller latency and cut it from 5.76 cm to 1.36 cm.
 
 ## Projects
 
