@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sree 👋</h1>
+<h1 align="center">Hi, I'm Sreelekshmi 👋</h1>
 
 <p align="center">
   Robot learning at FAU Erlangen-Nürnberg · getting learned policies off the GPU and onto real arms
