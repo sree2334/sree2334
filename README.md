@@ -1,23 +1,20 @@
-<h1 align="center">Sreelekshmi Vijayan Ganga</h1>
+<h1 align="center">Hi, I'm Sree 👋</h1>
 
 <p align="center">
-  Master's student at FAU Erlangen-Nürnberg · robot learning and real-time deployment
+  Robot learning at FAU Erlangen-Nürnberg · getting learned policies off the GPU and onto real arms
   <br>
   <a href="mailto:Sreeleksmiganga@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/sreelekshmi-vijayan-ganga-102902228">LinkedIn</a> ·
-  <a href="https://github.com/sree2334?tab=repositories">Repositories</a> ·
   Erlangen, Germany
 </p>
 
 ---
 
-I'm a Master's student at FAU Erlangen-Nürnberg working on robot learning. The part I like most is
-where a model leaves the GPU and has to move a real arm: training policies in PyTorch and Isaac Lab,
-testing them in MuJoCo, and running them in real time with C++ and ROS 2. At FAU's FAPS institute I
-work on vision-language-action models for garment grasping, from simulation towards real Kinova and
-UR5 arms.
+I study at FAU Erlangen-Nürnberg, where I train vision-language-action models for garment grasping
+and move them from simulation to real Kinova and UR5 arms.
 
-Open to working-student, internship and thesis roles in Germany.
+In my own projects I work on the parts around the model: how its actions reach a robot in real time,
+and how a robot works out which steps a task needs.
 
 ## Projects
 
@@ -45,13 +42,6 @@ raised complete retrieval at k=5 from 26% to 66% on 112 held-out tasks.
 </tr>
 </table>
 
-## Tools
+---
 
-**Languages:** C++17, Python<br>
-**Robotics:** ROS 2, ros2_control, MuJoCo, Isaac Sim, Isaac Lab<br>
-**Learning:** PyTorch, LeRobot, imitation learning, VLA fine-tuning, reinforcement learning
-
-## Experience
-
-**ISRO**, Indian Space Research Organisation: launch-vehicle control and navigation, and
-structural FEA, for PSLV and SSLV.
+<p align="center"><sub>Open to internship, working-student and thesis roles in Germany. Happy to talk robots.</sub></p>
