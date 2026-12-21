@@ -22,7 +22,7 @@ Open to working-student, internship and thesis roles in Germany.
 **Learning-based garment grasping** · FAPS, FAU Erlangen-Nürnberg · since Aug 2026<br>
 Vision-language-action models (X-VLA, SmolVLA, π0.5) for reaching, cube sorting and garment grasping,
 taken from Isaac Lab and LeRobot towards real Kinova and UR5 arms. Traced a reaching error to
-controller latency and cut it from 5.76 cm to 1.36 cm. The lab code is not public.
+controller latency and cut it from 5.76 cm to 1.36 cm.
 
 ## Projects
 
