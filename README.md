@@ -23,12 +23,12 @@ and how a robot works out which steps a task needs.
 <td width="50%" valign="top">
 <a href="https://github.com/sree2334/ur5e-policy-deploy"><img src="https://raw.githubusercontent.com/sree2334/ur5e-policy-deploy/main/docs/img/strategies.png" alt="Four chunk execution strategies compared" width="100%"></a>
 <h3><a href="https://github.com/sree2334/ur5e-policy-deploy">ur5e-policy-deploy</a></h3>
-C++17 runtime for executing VLA action chunks (ACT, SmolVLA) on a UR5e at 1 kHz: wait-free
-chunk handoff, four execution strategies, smooth upsampling. On a synthetic chunk stream,
-temporal ensembling cut tracking error from 148 to 17 mrad versus switching on arrival.
-ros2_control plugin and MuJoCo benchmark in progress.
+C++17 runtime and ros2_control controller for executing VLA action chunks (ACT, SmolVLA) on a
+UR5e at 1 kHz. In a closed-loop MuJoCo benchmark, naive chunk execution drops from 90% to 0% task
+success once inference takes 150 ms; latency-aware execution holds 95 to 100%. The benchmark also
+exposed a limiter bug, now fixed and tested.
 <br><br>
-<sub>C++17 · ROS 2 · ros2_control · MuJoCo</sub>
+<sub>C++17 · ROS 2 · ros2_control · MuJoCo · CI</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/sree2334/rag-robot-task-planner"><img src="https://raw.githubusercontent.com/sree2334/rag-robot-task-planner/main/docs/img/demo.gif" alt="UR5e in MuJoCo running a plan built from retrieved skills" width="100%"></a>
